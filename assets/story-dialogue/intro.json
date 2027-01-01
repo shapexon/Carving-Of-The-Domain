@@ -1,0 +1,40 @@
+{
+    "main": [
+        {
+            "text": "",
+            "aux": "bolded"
+        },
+        {
+            "text": "You pause, thinking back on your childhood. However long ago it was, you still remember how you were reared:",
+            "options": {
+                "val": "ORIGIN",
+                "answers": [
+                {"text": "A bustling city in the heartland of the Hemoshan Empire"},
+                {"text": "A secret community, nestled high in the mountain vales of the Order"},
+                {"text": "An austere logger's cabin located in the dense woodlands of Loganspur"},
+                {"text": "The son of a diabolist, left orphaned after his brutal execution"},
+                {"text": "A low ranking prince in the cruel desert kingdom of Srodo"},
+                {"text": "A Goggen, crawling from filth towards the light from an underground hive-city"}
+                ]
+            }
+        },
+        {
+            "switch": "ORIGIN",
+            "text": [
+                "You were christened as:",
+                "The Overseer designated you as:",
+                "Your parents named you:",
+                "Your father gave you no name, so you chose one yourself:",
+                "In the honor of your distinguished forbears, your parents christened you:"
+            ],
+            "input": {
+                "text": "Choose a name",
+                "val": "PLAYER_NAME"
+            }
+        },
+        {
+            "text":"italicized"
+        }
+    ],
+    "image": "example.jpeg"
+}

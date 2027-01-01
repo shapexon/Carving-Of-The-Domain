@@ -1,0 +1,4 @@
+shadercross tri.vert.hlsl -s HLSL -d MSL -t vertex   -e main -o tri.vert.msl
+shadercross tri.frag.hlsl -s HLSL -d MSL -t fragment -e main -o tri.frag.msl
+
+// Convert the HLSL to SPIR-V -> MSL

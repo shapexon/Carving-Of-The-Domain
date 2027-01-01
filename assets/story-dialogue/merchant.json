@@ -1,0 +1,20 @@
+{
+    "main": [
+        {
+            "text": "Your contact leads you through a dizzying maze of side roads and back alleys. "
+        },
+        {
+            "text": "The merchant speaks from behind the veil",
+            "options": {
+                "val": "ORIGIN",
+                "answers": [
+                    {"text": "I can offer coin, and a lot of it"},
+                    {"text": ""}
+                ]
+            }
+        }
+        
+        
+    ],
+    "image": "example.jpeg"
+}

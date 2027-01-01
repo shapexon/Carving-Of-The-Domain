@@ -1,0 +1,46 @@
+{
+    "main": [
+        {
+            "text": "A rough hand grabs your shoulder. Something cold and hard is pressing against the small of your back."
+        },
+        {
+            "text": "\"[name], I want you to listen very carefully to what I say. Yes I know who you are. I have a proposition.\"",
+            "options": {
+                "val": "REACTION",
+                "answers": [
+                    {"text": "Fight back: Turn around and strike this upstart in the face."},
+                    {"text": "Who do you think you are! Unhand me!"},
+                    {"text": "Stay silent and hear him out. You will play along, if it means saving your skin."}
+                ]
+            }
+        },
+        {
+            "switch": "REACTION",
+            "text": [
+                "The man steps back, deftly avoiding your strike. \"Unfortunate,\" he says, \"I would have thought you would be more reasonable.\"",
+                "The stranger looks taken aback, making a shushing gesture as he glaces worridly at the passerbys. \"I suppose subtly isn't your strong suit.\"",
+                "Will you come with me?"
+            ]
+        },
+        {
+            "if": "REACTION == 0",
+            "end": "The man slips away into the shadows of a back alley, and dissapears."
+        },
+        {
+            "val": "ANSWER",
+            "answers": [
+                "No, I'm not interested",
+                "Yes",
+                "Why not?"
+            ]
+        },
+        {
+            "if": "ANSWER == 0",
+            "end": "Y"
+        }
+        {
+            "text": "Really, I do "
+        }
+    ],
+    "image": "example.jpeg"
+}

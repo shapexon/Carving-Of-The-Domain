@@ -1,0 +1,207 @@
+{
+    "Hemnosha": {
+        "first": [
+            "Matthias",
+            "Baldwin",
+            "Raymond",
+            "Gregor",
+            "Timothy",
+            "Howard",
+            "Charles",
+            "Enoch",
+            "Adam",
+            "Etheldred",
+            "Nicholas",
+            "Aldous",
+            "John",
+            "Eustace",
+            "William"
+
+        ],
+        "first_female": [
+            "Ava",
+            "Elizabeth",
+            "Eden",
+            "Eve",
+            "F"
+        ],
+        "last": [
+            "Deleon",
+            "Belfast",
+            "Cordem",
+            "Faland",
+            "Smith",
+            "Gorcron",
+            "Ingoldsby",
+            "Benedictus"
+        ],
+        "titles": {
+            "ruler": "",
+            "general": "",
+            "officer_high": "",
+            "officer": ""
+        }
+    },
+    "Srodo": {
+        "first": [
+            "Franco",
+            "Saludon",
+            "Raymond",
+            "Francisco",
+            "Cyrus",
+            "Hamon",
+            "Gomest"
+        ],
+        "first_female": [
+            "Alba",
+            ""
+        ],
+        "last": [
+            "n/a"
+        ]
+    },
+    "Loganspur": {
+        "first": [
+            "Demarod",
+            "Agatha",
+            "Rhodius",
+            "Resrelle",
+            "Aetherflyd"
+        ],
+        "first_female": [
+            "Larkin",
+            "Fradelle",
+            "Rhoesia",
+            ""
+        ],
+        "last": [
+
+        ]
+    },
+    "Forgorlond": {
+        "first": [
+            "Revalgarix",
+            "Estoriax",
+            "Hann",
+            "Magnus",
+            "Paterick",
+            ""
+        ],
+        "first_female": [
+            "Firmin",
+            "Amandus",
+            ""
+        ],
+        "last": [
+
+        ]
+    },
+    "Nodros": {
+        "first": [
+            "Forlos",
+            "Geldeon",
+            "Jutt",
+            "Randel",
+            ""
+        ],
+        "first_female": [
+            "Aengal",
+            "Cass"
+        ],
+        "last": [
+            "Roon",
+            "Mirial",
+            "Nordon",
+            "Auerel"
+        ]
+    },
+    "Order": {
+        "first_male": [
+            "Darev",
+            ""
+        ],
+        "first_female": [
+            "",
+            ""
+        ],
+        "last": [
+
+        ]
+    },
+    "Illiondar": {
+        "first_male": [
+            "Areick",
+            "Tylo"
+        ],
+        "first_female": [
+            "Osyth",
+            "Ruby"
+        ],
+        "last": [
+
+        ]
+    },
+    "Dhelvon": {
+        "first": [
+
+        ],
+        "last": [
+            "Dhelvoni"
+        ]
+    },
+    "Fareni": {
+        "first_male": [
+            ""
+
+        ],
+        "first_female": [
+            "Tyrsca",
+            ""
+        ],
+        "last": [
+
+        ]
+    },
+    "Goggen": {
+        "first_male": [
+            "Crynzgog",
+            "Magog",
+            "Valgog",
+            "Du",
+            "Fel",
+            "Vesct",
+            "Hob"
+        ],
+        "first_female": [
+            "",
+            ""
+        ],
+        "last": [
+            "Gog"
+        ]
+    },
+    "Pagan_General": {
+        "first": [
+
+        ],
+        "first_femal": [
+
+        ],
+        "last": [
+
+        ]
+    },
+    "Christian_General": {
+        "first_male": [
+
+        ],
+        "first_female": [
+
+        ],
+        "last": [
+
+        ]
+    }
+
+    
+}

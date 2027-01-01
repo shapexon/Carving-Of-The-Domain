@@ -1,0 +1,757 @@
+build/external/glm/detail/glm.o: src/external/glm/detail/glm.cpp \
+  src/external/glm/detail/../gtx/dual_quaternion.hpp \
+  src/external/glm/detail/../gtx/../glm.hpp \
+  src/external/glm/detail/../gtx/../detail/_fixes.hpp \
+  src/external/glm/detail/../gtx/../detail/setup.hpp \
+  src/external/glm/detail/../simd/platform.h \
+  src/external/glm/detail/../gtx/../fwd.hpp \
+  src/external/glm/detail/../gtx/../detail/qualifier.hpp \
+  src/external/glm/detail/setup.hpp \
+  src/external/glm/detail/../gtx/../vec2.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_bool2.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_vec2.hpp \
+  src/external/glm/detail/qualifier.hpp \
+  src/external/glm/detail/type_vec2.inl \
+  src/external/glm/detail/./compute_vector_relational.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_bool2_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_float2.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_float2_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_double2.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_double2_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_int2.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_int2_sized.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/vector_int2.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/scalar_int_sized.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/setup.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_uint2.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_uint2_sized.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/vector_uint2.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/scalar_uint_sized.hpp \
+  src/external/glm/detail/../gtx/../vec3.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_bool3.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_vec3.hpp \
+  src/external/glm/detail/type_vec3.inl \
+  src/external/glm/detail/compute_vector_relational.hpp \
+  src/external/glm/detail/compute_vector_decl.hpp \
+  src/external/glm/detail/_vectorize.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_bool3_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_float3.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_float3_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_double3.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_double3_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_int3.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_int3_sized.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/vector_int3.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_uint3.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_uint3_sized.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/vector_uint3.hpp \
+  src/external/glm/detail/../gtx/../vec4.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_bool4.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_vec4.hpp \
+  src/external/glm/detail/type_vec4.inl \
+  src/external/glm/detail/../gtx/.././ext/vector_bool4_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_float4.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_float4_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_double4.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_double4_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_int4.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_int4_sized.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/vector_int4.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_uint4.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_uint4_sized.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/vector_uint4.hpp \
+  src/external/glm/detail/../gtx/../mat2x2.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_double2x2.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_mat2x2.hpp \
+  src/external/glm/detail/type_vec2.hpp \
+  src/external/glm/detail/type_mat2x2.inl \
+  src/external/glm/detail/../matrix.hpp \
+  src/external/glm/detail/../gtx/../mat2x3.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_double2x3.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_mat2x3.hpp \
+  src/external/glm/detail/type_vec3.hpp \
+  src/external/glm/detail/type_mat2x3.inl \
+  src/external/glm/detail/../gtx/.././ext/matrix_double2x3_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float2x3.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float2x3_precision.hpp \
+  src/external/glm/detail/../gtx/../mat2x4.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_double2x4.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_mat2x4.hpp \
+  src/external/glm/detail/type_vec4.hpp \
+  src/external/glm/detail/type_mat2x4.inl \
+  src/external/glm/detail/../gtx/.././ext/matrix_double2x4_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float2x4.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float2x4_precision.hpp \
+  src/external/glm/detail/../gtx/../mat3x2.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_double3x2.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_mat3x2.hpp \
+  src/external/glm/detail/type_mat3x2.inl \
+  src/external/glm/detail/../gtx/.././ext/matrix_double3x2_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float3x2.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float3x2_precision.hpp \
+  src/external/glm/detail/../gtx/../mat3x3.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_double3x3.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_mat3x3.hpp \
+  src/external/glm/detail/type_mat3x3.inl \
+  src/external/glm/detail/../common.hpp \
+  src/external/glm/detail/../gtx/../detail/func_common.inl \
+  src/external/glm/detail/../vector_relational.hpp \
+  src/external/glm/detail/../gtx/../detail/func_vector_relational.inl \
+  src/external/glm/detail/compute_common.hpp \
+  src/external/glm/detail/type_vec1.hpp \
+  src/external/glm/detail/type_vec1.inl \
+  src/external/glm/detail/../gtx/.././ext/matrix_double3x3_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float3x3.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float3x3_precision.hpp \
+  src/external/glm/detail/../gtx/../mat3x4.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_double3x4.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_mat3x4.hpp \
+  src/external/glm/detail/type_mat3x4.inl \
+  src/external/glm/detail/../gtx/.././ext/matrix_double3x4_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float3x4.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float3x4_precision.hpp \
+  src/external/glm/detail/../gtx/../mat4x2.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_double4x2.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_mat4x2.hpp \
+  src/external/glm/detail/type_mat4x2.inl \
+  src/external/glm/detail/../gtx/.././ext/matrix_double4x2_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float4x2.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float4x2_precision.hpp \
+  src/external/glm/detail/../gtx/../mat4x3.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_double4x3.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_mat4x3.hpp \
+  src/external/glm/detail/type_mat4x3.inl \
+  src/external/glm/detail/../gtx/.././ext/matrix_double4x3_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float4x3.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float4x3_precision.hpp \
+  src/external/glm/detail/../gtx/../mat4x4.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_double4x4.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_mat4x4.hpp \
+  src/external/glm/detail/type_mat4x4.inl \
+  src/external/glm/detail/../geometric.hpp \
+  src/external/glm/detail/../gtx/../detail/type_vec3.hpp \
+  src/external/glm/detail/../gtx/../detail/func_geometric.inl \
+  src/external/glm/detail/../exponential.hpp \
+  src/external/glm/detail/../gtx/../detail/type_vec1.hpp \
+  src/external/glm/detail/../gtx/../detail/type_vec2.hpp \
+  src/external/glm/detail/../gtx/../detail/type_vec4.hpp \
+  src/external/glm/detail/../gtx/../detail/func_exponential.inl \
+  src/external/glm/detail/../gtx/.././ext/matrix_double4x4_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float4x4.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float4x4_precision.hpp \
+  src/external/glm/detail/../gtx/../detail/func_matrix.inl \
+  src/external/glm/detail/../gtx/.././ext/matrix_double2x2_precision.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float2x2.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_float2x2_precision.hpp \
+  src/external/glm/detail/../gtx/../trigonometric.hpp \
+  src/external/glm/detail/../gtx/../detail/func_trigonometric.inl \
+  src/external/glm/detail/../gtx/../exponential.hpp \
+  src/external/glm/detail/../gtx/../common.hpp \
+  src/external/glm/detail/../gtx/../packing.hpp \
+  src/external/glm/detail/../gtx/../detail/func_packing.inl \
+  src/external/glm/detail/type_half.hpp \
+  src/external/glm/detail/type_half.inl \
+  src/external/glm/detail/../gtx/../geometric.hpp \
+  src/external/glm/detail/../gtx/../matrix.hpp \
+  src/external/glm/detail/../gtx/../vector_relational.hpp \
+  src/external/glm/detail/../gtx/../integer.hpp \
+  src/external/glm/detail/../gtx/../detail/func_integer.inl \
+  src/external/glm/detail/../gtx/../gtc/constants.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/scalar_constants.hpp \
+  src/external/glm/detail/../gtx/.././ext/scalar_constants.inl \
+  src/external/glm/detail/../gtx/../gtc/constants.inl \
+  src/external/glm/detail/../gtx/../gtc/quaternion.hpp \
+  src/external/glm/detail/../gtx/../gtc/../gtc/constants.hpp \
+  src/external/glm/detail/../gtx/../gtc/../gtc/matrix_transform.hpp \
+  src/external/glm/detail/../gtx/../gtc/../mat4x4.hpp \
+  src/external/glm/detail/../gtx/../gtc/../vec2.hpp \
+  src/external/glm/detail/../gtx/../gtc/../vec3.hpp \
+  src/external/glm/detail/../gtx/../gtc/../vec4.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/matrix_projection.hpp \
+  src/external/glm/detail/../gtx/.././ext/../gtc/constants.hpp \
+  src/external/glm/detail/../gtx/.././ext/../geometric.hpp \
+  src/external/glm/detail/../gtx/.././ext/../trigonometric.hpp \
+  src/external/glm/detail/../gtx/.././ext/../matrix.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_projection.inl \
+  src/external/glm/detail/../gtx/../gtc/../ext/matrix_clip_space.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/scalar_constants.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_clip_space.inl \
+  src/external/glm/detail/../gtx/../gtc/../ext/matrix_transform.hpp \
+  src/external/glm/detail/../gtx/.././ext/matrix_transform.inl \
+  src/external/glm/detail/../gtx/../gtc/matrix_transform.inl \
+  src/external/glm/detail/../gtx/../gtc/../geometric.hpp \
+  src/external/glm/detail/../gtx/../gtc/../trigonometric.hpp \
+  src/external/glm/detail/../gtx/../gtc/../matrix.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_relational.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/qualifier.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_relational.inl \
+  src/external/glm/detail/../gtx/.././ext/../vector_relational.hpp \
+  src/external/glm/detail/../gtx/.././ext/../common.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_float.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/quaternion_common.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/quaternion_geometric.hpp \
+  src/external/glm/detail/../gtx/.././ext/../exponential.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/vector_relational.hpp \
+  src/external/glm/detail/../gtx/.././ext/quaternion_geometric.inl \
+  src/external/glm/detail/../gtx/.././ext/quaternion_common.inl \
+  src/external/glm/detail/../gtx/../gtc/../ext/quaternion_float.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_quat.hpp \
+  src/external/glm/detail/../detail/type_mat3x3.hpp \
+  src/external/glm/detail/../detail/type_mat4x4.hpp \
+  src/external/glm/detail/../detail/type_vec3.hpp \
+  src/external/glm/detail/../detail/type_vec4.hpp \
+  src/external/glm/detail/../ext/vector_relational.hpp \
+  src/external/glm/detail/../ext/quaternion_relational.hpp \
+  src/external/glm/detail/../gtx/.././ext/quaternion_relational.inl \
+  src/external/glm/detail/../gtc/constants.hpp \
+  src/external/glm/detail/../gtc/matrix_transform.hpp \
+  src/external/glm/detail/type_quat.inl \
+  src/external/glm/detail/../trigonometric.hpp \
+  src/external/glm/detail/../ext/quaternion_common.hpp \
+  src/external/glm/detail/../ext/quaternion_geometric.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/quaternion_float_precision.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/quaternion_double.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/quaternion_double_precision.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/quaternion_relational.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/quaternion_geometric.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/quaternion_trigonometric.hpp \
+  src/external/glm/detail/../gtx/.././ext/scalar_constants.hpp \
+  src/external/glm/detail/../gtx/.././ext/vector_relational.hpp \
+  src/external/glm/detail/../gtx/.././ext/quaternion_trigonometric.inl \
+  src/external/glm/detail/../gtx/../gtc/../ext/quaternion_transform.hpp \
+  src/external/glm/detail/../gtx/.././ext/quaternion_transform.inl \
+  src/external/glm/detail/../gtx/../gtc/../detail/type_mat3x3.hpp \
+  src/external/glm/detail/../gtx/../gtc/../detail/type_mat4x4.hpp \
+  src/external/glm/detail/../gtx/../gtc/../detail/type_vec3.hpp \
+  src/external/glm/detail/../gtx/../gtc/../detail/type_vec4.hpp \
+  src/external/glm/detail/../gtx/../gtc/quaternion.inl \
+  src/external/glm/detail/../gtx/../gtc/../exponential.hpp \
+  src/external/glm/detail/../gtx/../gtc/epsilon.hpp \
+  src/external/glm/detail/../gtx/../gtc/../detail/setup.hpp \
+  src/external/glm/detail/../gtx/../gtc/../detail/qualifier.hpp \
+  src/external/glm/detail/../gtx/../gtc/epsilon.inl \
+  src/external/glm/detail/../gtx/../gtc/../vector_relational.hpp \
+  src/external/glm/detail/../gtx/../gtc/../common.hpp \
+  src/external/glm/detail/../gtx/dual_quaternion.inl \
+  src/external/glm/detail/../gtc/vec1.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_bool1.hpp \
+  src/external/glm/detail/../gtx/.././ext/../detail/type_vec1.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_bool1_precision.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_float1.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_float1_precision.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_double1.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_double1_precision.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_int1.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_int1_sized.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/vector_int1.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_uint1.hpp \
+  src/external/glm/detail/../gtx/../gtc/../ext/vector_uint1_sized.hpp \
+  src/external/glm/detail/../gtx/.././ext/../ext/vector_uint1.hpp \
+  src/external/glm/detail/../gtc/quaternion.hpp \
+  src/external/glm/detail/../ext/scalar_int_sized.hpp \
+  src/external/glm/detail/../ext/scalar_uint_sized.hpp \
+  src/external/glm/detail/../glm.hpp
+
+src/external/glm/detail/../gtx/dual_quaternion.hpp:
+
+src/external/glm/detail/../gtx/../glm.hpp:
+
+src/external/glm/detail/../gtx/../detail/_fixes.hpp:
+
+src/external/glm/detail/../gtx/../detail/setup.hpp:
+
+src/external/glm/detail/../simd/platform.h:
+
+src/external/glm/detail/../gtx/../fwd.hpp:
+
+src/external/glm/detail/../gtx/../detail/qualifier.hpp:
+
+src/external/glm/detail/setup.hpp:
+
+src/external/glm/detail/../gtx/../vec2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_bool2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_vec2.hpp:
+
+src/external/glm/detail/qualifier.hpp:
+
+src/external/glm/detail/type_vec2.inl:
+
+src/external/glm/detail/./compute_vector_relational.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_bool2_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_float2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_float2_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_double2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_double2_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_int2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_int2_sized.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/vector_int2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/scalar_int_sized.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/setup.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_uint2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_uint2_sized.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/vector_uint2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/scalar_uint_sized.hpp:
+
+src/external/glm/detail/../gtx/../vec3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_bool3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_vec3.hpp:
+
+src/external/glm/detail/type_vec3.inl:
+
+src/external/glm/detail/compute_vector_relational.hpp:
+
+src/external/glm/detail/compute_vector_decl.hpp:
+
+src/external/glm/detail/_vectorize.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_bool3_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_float3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_float3_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_double3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_double3_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_int3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_int3_sized.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/vector_int3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_uint3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_uint3_sized.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/vector_uint3.hpp:
+
+src/external/glm/detail/../gtx/../vec4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_bool4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_vec4.hpp:
+
+src/external/glm/detail/type_vec4.inl:
+
+src/external/glm/detail/../gtx/.././ext/vector_bool4_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_float4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_float4_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_double4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_double4_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_int4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_int4_sized.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/vector_int4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_uint4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_uint4_sized.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/vector_uint4.hpp:
+
+src/external/glm/detail/../gtx/../mat2x2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double2x2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_mat2x2.hpp:
+
+src/external/glm/detail/type_vec2.hpp:
+
+src/external/glm/detail/type_mat2x2.inl:
+
+src/external/glm/detail/../matrix.hpp:
+
+src/external/glm/detail/../gtx/../mat2x3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double2x3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_mat2x3.hpp:
+
+src/external/glm/detail/type_vec3.hpp:
+
+src/external/glm/detail/type_mat2x3.inl:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double2x3_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float2x3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float2x3_precision.hpp:
+
+src/external/glm/detail/../gtx/../mat2x4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double2x4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_mat2x4.hpp:
+
+src/external/glm/detail/type_vec4.hpp:
+
+src/external/glm/detail/type_mat2x4.inl:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double2x4_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float2x4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float2x4_precision.hpp:
+
+src/external/glm/detail/../gtx/../mat3x2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double3x2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_mat3x2.hpp:
+
+src/external/glm/detail/type_mat3x2.inl:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double3x2_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float3x2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float3x2_precision.hpp:
+
+src/external/glm/detail/../gtx/../mat3x3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double3x3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_mat3x3.hpp:
+
+src/external/glm/detail/type_mat3x3.inl:
+
+src/external/glm/detail/../common.hpp:
+
+src/external/glm/detail/../gtx/../detail/func_common.inl:
+
+src/external/glm/detail/../vector_relational.hpp:
+
+src/external/glm/detail/../gtx/../detail/func_vector_relational.inl:
+
+src/external/glm/detail/compute_common.hpp:
+
+src/external/glm/detail/type_vec1.hpp:
+
+src/external/glm/detail/type_vec1.inl:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double3x3_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float3x3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float3x3_precision.hpp:
+
+src/external/glm/detail/../gtx/../mat3x4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double3x4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_mat3x4.hpp:
+
+src/external/glm/detail/type_mat3x4.inl:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double3x4_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float3x4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float3x4_precision.hpp:
+
+src/external/glm/detail/../gtx/../mat4x2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double4x2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_mat4x2.hpp:
+
+src/external/glm/detail/type_mat4x2.inl:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double4x2_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float4x2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float4x2_precision.hpp:
+
+src/external/glm/detail/../gtx/../mat4x3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double4x3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_mat4x3.hpp:
+
+src/external/glm/detail/type_mat4x3.inl:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double4x3_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float4x3.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float4x3_precision.hpp:
+
+src/external/glm/detail/../gtx/../mat4x4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double4x4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_mat4x4.hpp:
+
+src/external/glm/detail/type_mat4x4.inl:
+
+src/external/glm/detail/../geometric.hpp:
+
+src/external/glm/detail/../gtx/../detail/type_vec3.hpp:
+
+src/external/glm/detail/../gtx/../detail/func_geometric.inl:
+
+src/external/glm/detail/../exponential.hpp:
+
+src/external/glm/detail/../gtx/../detail/type_vec1.hpp:
+
+src/external/glm/detail/../gtx/../detail/type_vec2.hpp:
+
+src/external/glm/detail/../gtx/../detail/type_vec4.hpp:
+
+src/external/glm/detail/../gtx/../detail/func_exponential.inl:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double4x4_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float4x4.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float4x4_precision.hpp:
+
+src/external/glm/detail/../gtx/../detail/func_matrix.inl:
+
+src/external/glm/detail/../gtx/.././ext/matrix_double2x2_precision.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float2x2.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_float2x2_precision.hpp:
+
+src/external/glm/detail/../gtx/../trigonometric.hpp:
+
+src/external/glm/detail/../gtx/../detail/func_trigonometric.inl:
+
+src/external/glm/detail/../gtx/../exponential.hpp:
+
+src/external/glm/detail/../gtx/../common.hpp:
+
+src/external/glm/detail/../gtx/../packing.hpp:
+
+src/external/glm/detail/../gtx/../detail/func_packing.inl:
+
+src/external/glm/detail/type_half.hpp:
+
+src/external/glm/detail/type_half.inl:
+
+src/external/glm/detail/../gtx/../geometric.hpp:
+
+src/external/glm/detail/../gtx/../matrix.hpp:
+
+src/external/glm/detail/../gtx/../vector_relational.hpp:
+
+src/external/glm/detail/../gtx/../integer.hpp:
+
+src/external/glm/detail/../gtx/../detail/func_integer.inl:
+
+src/external/glm/detail/../gtx/../gtc/constants.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/scalar_constants.hpp:
+
+src/external/glm/detail/../gtx/.././ext/scalar_constants.inl:
+
+src/external/glm/detail/../gtx/../gtc/constants.inl:
+
+src/external/glm/detail/../gtx/../gtc/quaternion.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../gtc/constants.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../gtc/matrix_transform.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../mat4x4.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../vec2.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../vec3.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../vec4.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/matrix_projection.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../gtc/constants.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../geometric.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../trigonometric.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../matrix.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_projection.inl:
+
+src/external/glm/detail/../gtx/../gtc/../ext/matrix_clip_space.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/scalar_constants.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_clip_space.inl:
+
+src/external/glm/detail/../gtx/../gtc/../ext/matrix_transform.hpp:
+
+src/external/glm/detail/../gtx/.././ext/matrix_transform.inl:
+
+src/external/glm/detail/../gtx/../gtc/matrix_transform.inl:
+
+src/external/glm/detail/../gtx/../gtc/../geometric.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../trigonometric.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../matrix.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_relational.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/qualifier.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_relational.inl:
+
+src/external/glm/detail/../gtx/.././ext/../vector_relational.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../common.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_float.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/quaternion_common.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/quaternion_geometric.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../exponential.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/vector_relational.hpp:
+
+src/external/glm/detail/../gtx/.././ext/quaternion_geometric.inl:
+
+src/external/glm/detail/../gtx/.././ext/quaternion_common.inl:
+
+src/external/glm/detail/../gtx/../gtc/../ext/quaternion_float.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_quat.hpp:
+
+src/external/glm/detail/../detail/type_mat3x3.hpp:
+
+src/external/glm/detail/../detail/type_mat4x4.hpp:
+
+src/external/glm/detail/../detail/type_vec3.hpp:
+
+src/external/glm/detail/../detail/type_vec4.hpp:
+
+src/external/glm/detail/../ext/vector_relational.hpp:
+
+src/external/glm/detail/../ext/quaternion_relational.hpp:
+
+src/external/glm/detail/../gtx/.././ext/quaternion_relational.inl:
+
+src/external/glm/detail/../gtc/constants.hpp:
+
+src/external/glm/detail/../gtc/matrix_transform.hpp:
+
+src/external/glm/detail/type_quat.inl:
+
+src/external/glm/detail/../trigonometric.hpp:
+
+src/external/glm/detail/../ext/quaternion_common.hpp:
+
+src/external/glm/detail/../ext/quaternion_geometric.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/quaternion_float_precision.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/quaternion_double.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/quaternion_double_precision.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/quaternion_relational.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/quaternion_geometric.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/quaternion_trigonometric.hpp:
+
+src/external/glm/detail/../gtx/.././ext/scalar_constants.hpp:
+
+src/external/glm/detail/../gtx/.././ext/vector_relational.hpp:
+
+src/external/glm/detail/../gtx/.././ext/quaternion_trigonometric.inl:
+
+src/external/glm/detail/../gtx/../gtc/../ext/quaternion_transform.hpp:
+
+src/external/glm/detail/../gtx/.././ext/quaternion_transform.inl:
+
+src/external/glm/detail/../gtx/../gtc/../detail/type_mat3x3.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../detail/type_mat4x4.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../detail/type_vec3.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../detail/type_vec4.hpp:
+
+src/external/glm/detail/../gtx/../gtc/quaternion.inl:
+
+src/external/glm/detail/../gtx/../gtc/../exponential.hpp:
+
+src/external/glm/detail/../gtx/../gtc/epsilon.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../detail/setup.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../detail/qualifier.hpp:
+
+src/external/glm/detail/../gtx/../gtc/epsilon.inl:
+
+src/external/glm/detail/../gtx/../gtc/../vector_relational.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../common.hpp:
+
+src/external/glm/detail/../gtx/dual_quaternion.inl:
+
+src/external/glm/detail/../gtc/vec1.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_bool1.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../detail/type_vec1.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_bool1_precision.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_float1.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_float1_precision.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_double1.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_double1_precision.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_int1.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_int1_sized.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/vector_int1.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_uint1.hpp:
+
+src/external/glm/detail/../gtx/../gtc/../ext/vector_uint1_sized.hpp:
+
+src/external/glm/detail/../gtx/.././ext/../ext/vector_uint1.hpp:
+
+src/external/glm/detail/../gtc/quaternion.hpp:
+
+src/external/glm/detail/../ext/scalar_int_sized.hpp:
+
+src/external/glm/detail/../ext/scalar_uint_sized.hpp:
+
+src/external/glm/detail/../glm.hpp:

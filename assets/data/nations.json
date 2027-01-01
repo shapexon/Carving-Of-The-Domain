@@ -1,0 +1,26 @@
+{
+    "nations": [
+        {
+        "name": "The Hemnost",
+        "cities": [
+            {
+                "x": 1865,
+                "y": 1245,
+                "name": "Helmron",
+                "tooltip": "A shining city on a hill; capital of the Hemnost",
+                "details": "The city is bustling with life",
+                "start_population": 10000
+            },
+            {
+                "x": 1960,
+                "y": 1085,
+                "name": "Dhelvon",
+                "tooltip": "The Fluvian City boasts some of the most impressive fortifications west of Grimstone Keep.",
+                "details": "The city is bustling with life",
+                "start_population": 10000
+            }
+        ],
+        "description": "A powerful empire"
+    }
+    ]
+}

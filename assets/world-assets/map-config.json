@@ -1,0 +1,8 @@
+{
+    "elevation": "assets/world-assets/heightmap1.png",
+    "sea-level": 99,
+    "roads-and-rivers": "assets/world-assets/rivers-and-roads.png",
+    "caves": "n/a",
+    "biomes": "n/a"
+
+}
